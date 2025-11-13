@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EVORA - Child Development Center providing expert care and development services for children">
+    <title>EVORA - Child Development Center</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" class="logo-svg">
+                    <circle cx="25" cy="25" r="23" fill="url(#logoGradient)" stroke="#fff" stroke-width="2"/>
+                    <path d="M25 10 L30 20 L40 22 L32 30 L34 40 L25 35 L16 40 L18 30 L10 22 L20 20 Z" fill="#fff"/>
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">EVORA</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#team" class="nav-link">Our Team</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-gradient">EVORA</span>
+                    <br>Child Development Center
+                </h1>
+                <p class="hero-subtitle">Nurturing Growth, Inspiring Futures</p>
+                <p class="hero-description">
+                    Where every child's potential blooms through expert care, 
+                    personalized therapy, and compassionate support.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                    <a href="#services" class="btn btn-secondary">Our Services</a>
+                </div>
+            </div>
+            <div class="hero-illustration">
+                <svg viewBox="0 0 500 500" class="hero-svg">
+                    <!-- Children playing illustration -->
+                    <defs>
+                        <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#FFE5E5;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="childGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FF6B9D;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#C44569;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="childGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4ECDC4;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#44A08D;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="childGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FFA500;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#FF6347;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="grassGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#7FFF00;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#32CD32;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    
+                    <!-- Background -->
+                    <rect width="500" height="500" fill="url(#skyGradient)" rx="30"/>
+                    
+                    <!-- Rainbow -->
+                    <path class="rainbow" d="M 50 250 Q 250 100 450 250" stroke="#FF69B4" stroke-width="8" fill="none" opacity="0.7" stroke-linecap="round"/>
+                    <path class="rainbow" d="M 50 260 Q 250 110 450 260" stroke="#FFD93D" stroke-width="8" fill="none" opacity="0.7" stroke-linecap="round"/>
+                    <path class="rainbow" d="M 50 270 Q 250 120 450 270" stroke="#4ECDC4" stroke-width="8" fill="none" opacity="0.7" stroke-linecap="round"/>
+                    <path class="rainbow" d="M 50 280 Q 250 130 450 280" stroke="#9B59B6" stroke-width="8" fill="none" opacity="0.7" stroke-linecap="round"/>
+                    
+                    <!-- Sun with face -->
+                    <circle cx="420" cy="80" r="45" fill="#FFD93D" opacity="0.9" class="sun"/>
+                    <circle cx="420" cy="80" r="55" fill="#FFD93D" opacity="0.3" class="sun-glow"/>
+                    <circle cx="410" cy="75" r="4" fill="#333"/>
+                    <circle cx="430" cy="75" r="4" fill="#333"/>
+                    <path d="M 410 88 Q 420 95 430 88" stroke="#FF6347" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    
+                    <!-- Clouds -->
+                    <g class="cloud cloud-1">
+                        <ellipse cx="100" cy="100" rx="35" ry="22" fill="white" opacity="0.9"/>
+                        <ellipse cx="125" cy="95" rx="40" ry="28" fill="white" opacity="0.9"/>
+                        <ellipse cx="150" cy="100" rx="35" ry="22" fill="white" opacity="0.9"/>
+                    </g>
+                    <g class="cloud cloud-2">
+                        <ellipse cx="300" cy="130" rx="30" ry="20" fill="white" opacity="0.9"/>
+                        <ellipse cx="320" cy="125" rx="35" ry="25" fill="white" opacity="0.9"/>
+                        <ellipse cx="340" cy="130" rx="30" ry="20" fill="white" opacity="0.9"/>
+                    </g>
+                    
+                    <!-- Grass ground -->
+                    <ellipse cx="250" cy="455" rx="240" ry="45" fill="url(#grassGradient)"/>
+                    
+                    <!-- Flowers -->
+                    <g class="flower flower-1">
+                        <circle cx="80" cy="430" r="8" fill="#FF69B4"/>
+                        <circle cx="75" cy="425" r="6" fill="#FF1493"/>
+                        <circle cx="85" cy="425" r="6" fill="#FF1493"/>
+                        <circle cx="80" cy="420" r="6" fill="#FF1493"/>
+                        <circle cx="80" cy="432" r="6" fill="#FF1493"/>
+                        <rect x="79" y="432" width="2" height="20" fill="#228B22"/>
+                    </g>
+                    <g class="flower flower-2">
+                        <circle cx="430" cy="440" r="7" fill="#FFD93D"/>
+                        <circle cx="425" cy="436" r="5" fill="#FFA500"/>
+                        <circle cx="435" cy="436" r="5" fill="#FFA500"/>
+                        <circle cx="430" cy="432" r="5" fill="#FFA500"/>
+                        <circle cx="430" cy="444" r="5" fill="#FFA500"/>
+                        <rect x="429" y="444" width="2" height="18" fill="#228B22"/>
+                    </g>
+                    
+                    <!-- Building Blocks (Left) -->
+                    <g class="blocks">
+                        <rect x="50" y="390" width="40" height="40" fill="#FF6B9D" rx="5" class="block block-1"/>
+                        <text x="70" y="415" font-size="24" fill="white" text-anchor="middle" font-weight="bold">A</text>
+                        <rect x="50" y="345" width="40" height="40" fill="#4ECDC4" rx="5" class="block block-2"/>
+                        <text x="70" y="370" font-size="24" fill="white" text-anchor="middle" font-weight="bold">B</text>
+                        <rect x="95" y="390" width="40" height="40" fill="#FFD93D" rx="5" class="block block-3"/>
+                        <text x="115" y="415" font-size="24" fill="white" text-anchor="middle" font-weight="bold">C</text>
+                    </g>
+                    
+                    <!-- Teddy Bear (Right) -->
+                    <g class="teddy">
+                        <ellipse cx="410" cy="380" rx="25" ry="28" fill="#D2691E"/>
+                        <circle cx="410" cy="355" r="22" fill="#D2691E"/>
+                        <circle cx="398" cy="350" r="8" fill="#F4A460"/>
+                        <circle cx="422" cy="350" r="8" fill="#F4A460"/>
+                        <circle cx="405" cy="355" r="3" fill="#333"/>
+                        <circle cx="415" cy="355" r="3" fill="#333"/>
+                        <ellipse cx="410" cy="362" r="5" ry="4" fill="#8B4513"/>
+                        <circle cx="385" cy="375" r="12" fill="#D2691E"/>
+                        <circle cx="435" cy="375" r="12" fill="#D2691E"/>
+                        <ellipse cx="405" cy="408" r="10" ry="12" fill="#D2691E"/>
+                        <ellipse cx="415" cy="408" r="10" ry="12" fill="#D2691E"/>
+                    </g>
+                    
+                    <!-- Child 1 (Left - with toy) -->
+                    <g class="child child-1">
+                        <circle cx="170" cy="270" r="32" fill="#FFDAB9"/>
+                        <path d="M 150 260 Q 155 250 165 248 Q 175 246 180 255" stroke="#8B4513" stroke-width="3" fill="none"/>
+                        <circle cx="162" cy="268" r="5" fill="#333"/>
+                        <circle cx="178" cy="268" r="5" fill="#333"/>
+                        <path d="M 163 280 Q 170 286 177 280" stroke="#FF69B4" stroke-width="3" fill="none" stroke-linecap="round"/>
+                        <circle cx="152" cy="265" r="6" fill="#FF69B4" opacity="0.6"/>
+                        <circle cx="188" cy="265" r="6" fill="#FF69B4" opacity="0.6"/>
+                        <rect x="145" y="302" width="50" height="70" rx="25" fill="url(#childGradient1)"/>
+                        <rect x="140" y="320" width="18" height="55" rx="9" fill="url(#childGradient1)"/>
+                        <rect x="192" y="320" width="18" height="55" rx="9" fill="url(#childGradient1)"/>
+                        <rect x="150" y="368" width="16" height="40" rx="8" fill="#FFDAB9"/>
+                        <rect x="174" y="368" width="16" height="40" rx="8" fill="#FFDAB9"/>
+                        <ellipse cx="158" cy="406" rx="12" ry="8" fill="#FF1493"/>
+                        <ellipse cx="182" cy="406" rx="12" ry="8" fill="#FF1493"/>
+                    </g>
+                    
+                    <!-- Child 2 (Center - jumping) -->
+                    <g class="child child-2">
+                        <circle cx="250" cy="250" r="35" fill="#FFDAB9"/>
+                        <path d="M 228 238 Q 233 228 243 226 Q 253 224 258 233" stroke="#8B4513" stroke-width="3" fill="none"/>
+                        <circle cx="240" cy="248" r="5" fill="#333"/>
+                        <circle cx="260" cy="248" r="5" fill="#333"/>
+                        <path d="M 241 262 Q 250 268 259 262" stroke="#FF69B4" stroke-width="3" fill="none" stroke-linecap="round"/>
+                        <circle cx="228" cy="245" r="6" fill="#FFD93D" opacity="0.6"/>
+                        <circle cx="272" cy="245" r="6" fill="#FFD93D" opacity="0.6"/>
+                        <rect x="218" y="285" width="64" height="80" rx="32" fill="url(#childGradient2)"/>
+                        <rect x="210" y="310" width="20" height="58" rx="10" fill="url(#childGradient2)"/>
+                        <rect x="288" y="310" width="20" height="58" rx="10" fill="url(#childGradient2)"/>
+                        <rect x="223" y="362" width="18" height="42" rx="9" fill="#FFDAB9"/>
+                        <rect x="259" y="362" width="18" height="42" rx="9" fill="#FFDAB9"/>
+                        <ellipse cx="232" cy="402" rx="13" ry="9" fill="#4ECDC4"/>
+                        <ellipse cx="268" cy="402" rx="13" ry="9" fill="#4ECDC4"/>
+                    </g>
+                    
+                    <!-- Child 3 (Right - with ball) -->
+                    <g class="child child-3">
+                        <circle cx="350" cy="280" r="34" fill="#FFDAB9"/>
+                        <path d="M 328 268 Q 333 258 343 256 Q 353 254 358 263" stroke="#8B4513" stroke-width="3" fill="none"/>
+                        <circle cx="340" cy="278" r="5" fill="#333"/>
+                        <circle cx="360" cy="278" r="5" fill="#333"/>
+                        <path d="M 341 290 Q 350 296 359 290" stroke="#FF69B4" stroke-width="3" fill="none" stroke-linecap="round"/>
+                        <circle cx="328" cy="275" r="6" fill="#4ECDC4" opacity="0.6"/>
+                        <circle cx="372" cy="275" r="6" fill="#4ECDC4" opacity="0.6"/>
+                        <rect x="320" y="314" width="60" height="75" rx="30" fill="url(#childGradient3)"/>
+                        <rect x="313" y="335" width="19" height="58" rx="10" fill="url(#childGradient3)"/>
+                        <rect x="388" y="335" width="19" height="58" rx="10" fill="url(#childGradient3)"/>
+                        <rect x="325" y="385" width="17" height="42" rx="9" fill="#FFDAB9"/>
+                        <rect x="358" y="385" width="17" height="42" rx="9" fill="#FFDAB9"/>
+                        <ellipse cx="333" cy="425" rx="12" ry="8" fill="#9B59B6"/>
+                        <ellipse cx="366" cy="425" rx="12" ry="8" fill="#9B59B6"/>
+                    </g>
+                    
+                    <!-- Ball near child 3 -->
+                    <circle cx="390" cy="350" r="18" fill="#FF6347" class="toy-ball"/>
+                    <circle cx="390" cy="350" r="18" fill="white" opacity="0.3" class="toy-ball"/>
+                    <path d="M 375 350 Q 390 345 405 350" stroke="white" stroke-width="2" fill="none"/>
+                    <path d="M 390 335 Q 395 350 390 365" stroke="white" stroke-width="2" fill="none"/>
+                    
+                    <!-- Colorful Balloons -->
+                    <g class="balloon balloon-1">
+                        <ellipse cx="100" cy="180" rx="22" ry="28" fill="#FF1493"/>
+                        <path d="M 100 208 Q 98 220 95 245" stroke="#666" stroke-width="1.5" fill="none"/>
+                        <ellipse cx="100" cy="185" rx="8" ry="6" fill="white" opacity="0.6"/>
+                    </g>
+                    <g class="balloon balloon-2">
+                        <ellipse cx="150" cy="160" rx="24" ry="30" fill="#00CED1"/>
+                        <path d="M 150 190 Q 148 205 145 235" stroke="#666" stroke-width="1.5" fill="none"/>
+                        <ellipse cx="150" cy="165" rx="9" ry="7" fill="white" opacity="0.6"/>
+                    </g>
+                    <g class="balloon balloon-3">
+                        <ellipse cx="380" cy="200" rx="20" ry="26" fill="#FFD700"/>
+                        <path d="M 380 226 Q 378 240 375 265" stroke="#666" stroke-width="1.5" fill="none"/>
+                        <ellipse cx="380" cy="205" rx="7" ry="6" fill="white" opacity="0.6"/>
+                    </g>
+                    <g class="balloon balloon-4">
+                        <ellipse cx="430" cy="190" rx="21" ry="27" fill="#9370DB"/>
+                        <path d="M 430 217 Q 428 232 425 258" stroke="#666" stroke-width="1.5" fill="none"/>
+                        <ellipse cx="430" cy="195" rx="8" ry="6" fill="white" opacity="0.6"/>
+                    </g>
+                    
+                    <!-- Stars and Sparkles -->
+                    <path class="star star-1" d="M 60 140 L 64 150 L 74 152 L 66 159 L 68 169 L 60 164 L 52 169 L 54 159 L 46 152 L 56 150 Z" fill="#FFD700"/>
+                    <path class="star star-2" d="M 460 110 L 464 120 L 474 122 L 466 129 L 468 139 L 460 134 L 452 139 L 454 129 L 446 122 L 456 120 Z" fill="#FF69B4"/>
+                    <path class="star star-3" d="M 40 340 L 43 347 L 51 348 L 45 353 L 47 361 L 40 357 L 33 361 L 35 353 L 29 348 L 37 347 Z" fill="#00CED1"/>
+                    <circle class="sparkle sparkle-1" cx="200" cy="150" r="3" fill="#FFD700" opacity="0.8"/>
+                    <circle class="sparkle sparkle-2" cx="350" cy="170" r="3" fill="#FF69B4" opacity="0.8"/>
+                    <circle class="sparkle sparkle-3" cx="280" cy="190" r="3" fill="#00CED1" opacity="0.8"/>
+                    
+                    <!-- Crayons on ground -->
+                    <g class="crayon crayon-1">
+                        <rect x="180" y="430" width="8" height="30" fill="#FF6347" rx="2" transform="rotate(-25 184 445)"/>
+                        <polygon points="184,430 180,425 188,425" fill="#8B0000" transform="rotate(-25 184 427)"/>
+                    </g>
+                    <g class="crayon crayon-2">
+                        <rect x="200" y="433" width="8" height="30" fill="#4169E1" rx="2" transform="rotate(15 204 448)"/>
+                        <polygon points="204,433 200,428 208,428" fill="#191970" transform="rotate(15 204 430)"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About EVORA</h2>
+                <p class="section-subtitle">Dedicated to Your Child's Development</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        At EVORA Child Development Center, we believe every child is unique and deserves 
+                        personalized care that nurtures their full potential. Our team of experienced 
+                        professionals combines expertise with compassion to provide comprehensive 
+                        developmental support.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="60" height="60" viewBox="0 0 60 60">
+                                    <circle cx="30" cy="30" r="28" fill="#667eea" opacity="0.1"/>
+                                    <path d="M 30 15 L 35 25 L 45 27 L 37 35 L 39 45 L 30 40 L 21 45 L 23 35 L 15 27 L 25 25 Z" fill="#667eea"/>
+                                </svg>
+                            </div>
+                            <h3>Expert Care</h3>
+                            <p>Certified professionals with years of experience</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="60" height="60" viewBox="0 0 60 60">
+                                    <circle cx="30" cy="30" r="28" fill="#f093fb" opacity="0.1"/>
+                                    <path d="M 30 20 Q 35 20 38 25 Q 40 30 38 35 Q 35 40 30 40 Q 25 40 22 35 Q 20 30 22 25 Q 25 20 30 20 Z M 30 25 L 30 35 M 25 30 L 35 30" stroke="#f093fb" stroke-width="3" fill="none" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3>Personalized Programs</h3>
+                            <p>Tailored to each child's unique needs</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="60" height="60" viewBox="0 0 60 60">
+                                    <circle cx="30" cy="30" r="28" fill="#4ECDC4" opacity="0.1"/>
+                                    <circle cx="30" cy="25" r="8" fill="#4ECDC4"/>
+                                    <path d="M 15 45 Q 15 35 30 35 Q 45 35 45 45" fill="#4ECDC4"/>
+                                    <circle cx="20" cy="28" r="5" fill="#4ECDC4" opacity="0.7"/>
+                                    <circle cx="40" cy="28" r="5" fill="#4ECDC4" opacity="0.7"/>
+                                </svg>
+                            </div>
+                            <h3>Family Support</h3>
+                            <p>Involving families every step of the way</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose EVORA</h2>
+                <p class="section-subtitle">Trusted by Families Across the Region</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="35" fill="#FF6B9D" opacity="0.15"/>
+                            <circle cx="40" cy="32" r="12" fill="#FF6B9D"/>
+                            <path d="M 20 60 Q 20 45 40 45 Q 60 45 60 60" fill="#FF6B9D"/>
+                        </svg>
+                    </div>
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Children Helped</div>
+                    <p class="stat-description">Success stories every year</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="35" fill="#FFD93D" opacity="0.15"/>
+                            <path d="M 30 30 L 35 45 L 25 37 L 40 37 L 30 45 Z" fill="#FFD93D"/>
+                            <path d="M 50 30 L 55 45 L 45 37 L 60 37 L 50 45 Z" fill="#FFD93D"/>
+                            <circle cx="40" cy="55" r="8" fill="#FFD93D"/>
+                        </svg>
+                    </div>
+                    <div class="stat-number" data-target="25">0</div>
+                    <div class="stat-label">Expert Therapists</div>
+                    <p class="stat-description">Qualified professionals</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="35" fill="#00CED1" opacity="0.15"/>
+                            <rect x="25" y="25" width="30" height="35" rx="3" fill="none" stroke="#00CED1" stroke-width="3"/>
+                            <line x1="30" y1="35" x2="50" y2="35" stroke="#00CED1" stroke-width="2"/>
+                            <line x1="30" y1="43" x2="50" y2="43" stroke="#00CED1" stroke-width="2"/>
+                            <line x1="30" y1="51" x2="45" y2="51" stroke="#00CED1" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Years Experience</div>
+                    <p class="stat-description">Serving the community</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="35" fill="#9370DB" opacity="0.15"/>
+                            <path d="M 40 20 L 45 35 L 60 37 L 48 48 L 52 63 L 40 55 L 28 63 L 32 48 L 20 37 L 35 35 Z" fill="#9370DB"/>
+                        </svg>
+                    </div>
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-label">Success Rate</div>
+                    <p class="stat-description">Improved development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive Care for Every Child</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <defs>
+                                <linearGradient id="serviceGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#667eea"/>
+                                    <stop offset="100%" style="stop-color:#764ba2"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="40" cy="40" r="35" fill="url(#serviceGradient1)" opacity="0.15"/>
+                            <path d="M 30 30 Q 35 25 40 30 Q 45 25 50 30" stroke="url(#serviceGradient1)" stroke-width="3" fill="none" stroke-linecap="round"/>
+                            <circle cx="33" cy="37" r="2" fill="url(#serviceGradient1)"/>
+                            <circle cx="47" cy="37" r="2" fill="url(#serviceGradient1)"/>
+                            <path d="M 30 48 Q 40 55 50 48" stroke="url(#serviceGradient1)" stroke-width="3" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Speech Therapy</h3>
+                    <p class="service-description">
+                        Helping children develop communication skills through engaging activities 
+                        and evidence-based techniques.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <defs>
+                                <linearGradient id="serviceGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#f093fb"/>
+                                    <stop offset="100%" style="stop-color:#f5576c"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="40" cy="40" r="35" fill="url(#serviceGradient2)" opacity="0.15"/>
+                            <rect x="25" y="30" width="30" height="35" rx="5" fill="none" stroke="url(#serviceGradient2)" stroke-width="3"/>
+                            <line x1="30" y1="40" x2="50" y2="40" stroke="url(#serviceGradient2)" stroke-width="2"/>
+                            <line x1="30" y1="48" x2="50" y2="48" stroke="url(#serviceGradient2)" stroke-width="2"/>
+                            <line x1="30" y1="56" x2="45" y2="56" stroke="url(#serviceGradient2)" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Occupational Therapy</h3>
+                    <p class="service-description">
+                        Supporting fine motor skills, sensory processing, and daily living activities 
+                        for independent growth.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <defs>
+                                <linearGradient id="serviceGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4ECDC4"/>
+                                    <stop offset="100%" style="stop-color:#44A08D"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="40" cy="40" r="35" fill="url(#serviceGradient3)" opacity="0.15"/>
+                            <circle cx="40" cy="35" r="8" fill="none" stroke="url(#serviceGradient3)" stroke-width="3"/>
+                            <path d="M 28 43 Q 28 50 40 50 Q 52 50 52 43" fill="none" stroke="url(#serviceGradient3)" stroke-width="3" stroke-linecap="round"/>
+                            <line x1="32" y1="50" x2="30" y2="60" stroke="url(#serviceGradient3)" stroke-width="3" stroke-linecap="round"/>
+                            <line x1="48" y1="50" x2="50" y2="60" stroke="url(#serviceGradient3)" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Physical Therapy</h3>
+                    <p class="service-description">
+                        Enhancing gross motor skills, strength, and coordination through 
+                        play-based therapeutic interventions.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <defs>
+                                <linearGradient id="serviceGradient4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FFD93D"/>
+                                    <stop offset="100%" style="stop-color:#FF6B6B"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="40" cy="40" r="35" fill="url(#serviceGradient4)" opacity="0.15"/>
+                            <path d="M 30 45 Q 40 35 50 45" fill="none" stroke="url(#serviceGradient4)" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="35" cy="38" r="3" fill="url(#serviceGradient4)"/>
+                            <circle cx="45" cy="38" r="3" fill="url(#serviceGradient4)"/>
+                            <path d="M 25 30 Q 30 20 40 25 Q 50 20 55 30" stroke="url(#serviceGradient4)" stroke-width="3" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Behavioral Therapy</h3>
+                    <p class="service-description">
+                        Addressing behavioral challenges with positive reinforcement and 
+                        structured support strategies.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <defs>
+                                <linearGradient id="serviceGradient5" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#a8edea"/>
+                                    <stop offset="100%" style="stop-color:#fed6e3"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="40" cy="40" r="35" fill="url(#serviceGradient5)" opacity="0.3"/>
+                            <rect x="30" y="28" width="20" height="28" rx="3" fill="none" stroke="#667eea" stroke-width="3"/>
+                            <line x1="35" y1="34" x2="45" y2="34" stroke="#667eea" stroke-width="2"/>
+                            <line x1="35" y1="40" x2="45" y2="40" stroke="#667eea" stroke-width="2"/>
+                            <line x1="35" y1="46" x2="42" y2="46" stroke="#667eea" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Developmental Assessment</h3>
+                    <p class="service-description">
+                        Comprehensive evaluations to identify strengths and create personalized 
+                        development plans.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <defs>
+                                <linearGradient id="serviceGradient6" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ffecd2"/>
+                                    <stop offset="100%" style="stop-color:#fcb69f"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="40" cy="40" r="35" fill="url(#serviceGradient6)" opacity="0.3"/>
+                            <path d="M 30 40 Q 40 30 50 40 T 30 40" fill="none" stroke="#FF6B6B" stroke-width="3"/>
+                            <circle cx="35" cy="38" r="2" fill="#FF6B6B"/>
+                            <circle cx="45" cy="38" r="2" fill="#FF6B6B"/>
+                            <path d="M 25 28 Q 30 22 35 28" stroke="#FF6B6B" stroke-width="2" fill="none"/>
+                            <path d="M 45 28 Q 50 22 55 28" stroke="#FF6B6B" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Parent Counseling</h3>
+                    <p class="service-description">
+                        Guiding families with expert advice, strategies, and emotional support 
+                        throughout the journey.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Meet Our Team</h2>
+                <p class="section-subtitle">Experienced Professionals Caring for Your Child</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="avatar-placeholder">
+                            <svg width="100" height="100" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="48" fill="#667eea" opacity="0.2"/>
+                                <circle cx="50" cy="40" r="18" fill="#667eea"/>
+                                <path d="M 20 85 Q 20 60 50 60 Q 80 60 80 85" fill="#667eea"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="member-name">Dr. Sarah Johnson</h3>
+                    <p class="member-role">Clinical Director</p>
+                    <p class="member-bio">15+ years in pediatric development</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="avatar-placeholder">
+                            <svg width="100" height="100" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="48" fill="#f093fb" opacity="0.2"/>
+                                <circle cx="50" cy="40" r="18" fill="#f093fb"/>
+                                <path d="M 20 85 Q 20 60 50 60 Q 80 60 80 85" fill="#f093fb"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="member-name">Michael Chen</h3>
+                    <p class="member-role">Speech Therapist</p>
+                    <p class="member-bio">Certified in pediatric communication</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="avatar-placeholder">
+                            <svg width="100" height="100" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="48" fill="#4ECDC4" opacity="0.2"/>
+                                <circle cx="50" cy="40" r="18" fill="#4ECDC4"/>
+                                <path d="M 20 85 Q 20 60 50 60 Q 80 60 80 85" fill="#4ECDC4"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="member-name">Emily Rodriguez</h3>
+                    <p class="member-role">Occupational Therapist</p>
+                    <p class="member-bio">Specialist in sensory integration</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="avatar-placeholder">
+                            <svg width="100" height="100" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="48" fill="#FFD93D" opacity="0.2"/>
+                                <circle cx="50" cy="40" r="18" fill="#FFD93D"/>
+                                <path d="M 20 85 Q 20 60 50 60 Q 80 60 80 85" fill="#FFD93D"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="member-name">David Thompson</h3>
+                    <p class="member-role">Physical Therapist</p>
+                    <p class="member-bio">Expert in motor development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section id="success-stories" class="success-stories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Success Stories</h2>
+                <p class="section-subtitle">Real Progress, Real Hope</p>
+            </div>
+            <div class="stories-grid">
+                <div class="story-card">
+                    <div class="story-header">
+                        <div class="story-icon">🎯</div>
+                        <div class="story-meta">
+                            <h3>Age: 4 Years</h3>
+                            <span class="story-tag">Speech Therapy</span>
+                        </div>
+                    </div>
+                    <div class="story-content">
+                        <h4>From Non-Verbal to Conversational</h4>
+                        <p><strong>Challenge:</strong> Alex came to us at age 3 with minimal verbal communication, struggling to express basic needs.</p>
+                        <p><strong>Intervention:</strong> Intensive speech therapy combined with play-based learning over 12 months.</p>
+                        <p><strong>Outcome:</strong> Now speaks in complete sentences, actively participates in preschool, and confidently communicates with peers and family.</p>
+                    </div>
+                    <div class="story-progress">
+                        <div class="progress-label">Communication Skills</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="90"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="story-card">
+                    <div class="story-header">
+                        <div class="story-icon">🌟</div>
+                        <div class="story-meta">
+                            <h3>Age: 5 Years</h3>
+                            <span class="story-tag">Occupational Therapy</span>
+                        </div>
+                    </div>
+                    <div class="story-content">
+                        <h4>Building Independence Through Motor Skills</h4>
+                        <p><strong>Challenge:</strong> Emma had difficulty with fine motor skills, affecting daily activities like eating and dressing.</p>
+                        <p><strong>Intervention:</strong> Personalized OT program focusing on hand-eye coordination and sensory integration.</p>
+                        <p><strong>Outcome:</strong> Successfully learned to dress independently, improved handwriting, and gained confidence in self-care activities.</p>
+                    </div>
+                    <div class="story-progress">
+                        <div class="progress-label">Fine Motor Skills</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="85"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="story-card">
+                    <div class="story-header">
+                        <div class="story-icon">⚡</div>
+                        <div class="story-meta">
+                            <h3>Age: 6 Years</h3>
+                            <span class="story-tag">Behavioral Therapy</span>
+                        </div>
+                    </div>
+                    <div class="story-content">
+                        <h4>Overcoming Social Challenges</h4>
+                        <p><strong>Challenge:</strong> Liam exhibited behavioral challenges that made social interactions and classroom participation difficult.</p>
+                        <p><strong>Intervention:</strong> Structured behavioral therapy with positive reinforcement strategies over 18 months.</p>
+                        <p><strong>Outcome:</strong> Dramatic improvement in social skills, successfully integrated into mainstream classroom, and developed meaningful friendships.</p>
+                    </div>
+                    <div class="story-progress">
+                        <div class="progress-label">Social Integration</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="92"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-section">
+                <h3>Start Your Child's Success Story</h3>
+                <p>Every child's journey is unique. Let us create a personalized plan for your child.</p>
+                <a href="#contact" class="btn btn-primary">Schedule a Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Parents Say</h2>
+                <p class="section-subtitle">Stories of Growth and Success</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-icon">
+                        <svg width="50" height="50" viewBox="0 0 50 50">
+                            <path d="M 10 25 Q 10 15 15 10 Q 20 5 25 10 L 25 30 L 15 30 Q 10 30 10 25 Z" fill="#667eea" opacity="0.3"/>
+                            <path d="M 25 25 Q 25 15 30 10 Q 35 5 40 10 L 40 30 L 30 30 Q 25 30 25 25 Z" fill="#667eea" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "EVORA has been a blessing for our family. My son's speech has improved 
+                        dramatically in just 6 months. The therapists are patient, caring, and truly 
+                        dedicated to helping our children succeed."
+                    </p>
+                    <div class="testimonial-author">
+                        <strong>Jennifer M.</strong>
+                        <span>Parent of a 4-year-old</span>
+                    </div>
+                    <div class="testimonial-rating">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-icon">
+                        <svg width="50" height="50" viewBox="0 0 50 50">
+                            <path d="M 10 25 Q 10 15 15 10 Q 20 5 25 10 L 25 30 L 15 30 Q 10 30 10 25 Z" fill="#f093fb" opacity="0.3"/>
+                            <path d="M 25 25 Q 25 15 30 10 Q 35 5 40 10 L 40 30 L 30 30 Q 25 30 25 25 Z" fill="#f093fb" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "The personalized attention my daughter receives at EVORA is exceptional. 
+                        Every session is tailored to her needs, and we've seen incredible progress in 
+                        her motor skills and confidence."
+                    </p>
+                    <div class="testimonial-author">
+                        <strong>Robert K.</strong>
+                        <span>Parent of a 5-year-old</span>
+                    </div>
+                    <div class="testimonial-rating">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-icon">
+                        <svg width="50" height="50" viewBox="0 0 50 50">
+                            <path d="M 10 25 Q 10 15 15 10 Q 20 5 25 10 L 25 30 L 15 30 Q 10 30 10 25 Z" fill="#4ECDC4" opacity="0.3"/>
+                            <path d="M 25 25 Q 25 15 30 10 Q 35 5 40 10 L 40 30 L 30 30 Q 25 30 25 25 Z" fill="#4ECDC4" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "We couldn't be happier with EVORA. The staff genuinely cares about each child's 
+                        development and keeps us involved every step of the way. Our son looks forward 
+                        to every visit!"
+                    </p>
+                    <div class="testimonial-author">
+                        <strong>Priya S.</strong>
+                        <span>Parent of a 3-year-old</span>
+                    </div>
+                    <div class="testimonial-rating">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We're Here to Help Your Child Thrive</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40">
+                                <circle cx="20" cy="20" r="18" fill="#667eea" opacity="0.2"/>
+                                <path d="M 15 15 L 15 25 L 25 25 L 25 15 Z M 20 15 L 20 10 M 20 25 L 20 30 M 15 20 L 10 20 M 25 20 L 30 20" stroke="#667eea" stroke-width="2" fill="none" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Child Development Lane<br>Healthcare District, City 12345</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40">
+                                <circle cx="20" cy="20" r="18" fill="#f093fb" opacity="0.2"/>
+                                <path d="M 12 14 Q 12 12 14 12 L 18 12 L 20 16 L 18 18 Q 18 20 20 22 Q 22 24 24 24 L 26 22 L 30 24 L 30 28 Q 30 30 28 30 Q 18 30 12 20 Q 12 16 12 14 Z" fill="#f093fb"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>(555) 123-4567<br>Mon-Fri: 8AM - 6PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40">
+                                <circle cx="20" cy="20" r="18" fill="#4ECDC4" opacity="0.2"/>
+                                <rect x="10" y="14" width="20" height="14" rx="2" fill="none" stroke="#4ECDC4" stroke-width="2"/>
+                                <path d="M 10 14 L 20 22 L 30 14" stroke="#4ECDC4" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@evora.com<br>support@evora.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service">
+                                <option value="">Select Service</option>
+                                <option value="speech">Speech Therapy</option>
+                                <option value="occupational">Occupational Therapy</option>
+                                <option value="physical">Physical Therapy</option>
+                                <option value="behavioral">Behavioral Therapy</option>
+                                <option value="assessment">Developmental Assessment</option>
+                                <option value="counseling">Parent Counseling</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your child's needs..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 50 50" class="logo-svg">
+                            <circle cx="25" cy="25" r="23" fill="url(#footerLogoGradient)" stroke="#fff" stroke-width="2"/>
+                            <path d="M25 10 L30 20 L40 22 L32 30 L34 40 L25 35 L16 40 L18 30 L10 22 L20 20 Z" fill="#fff"/>
+                            <defs>
+                                <linearGradient id="footerLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <h3>EVORA</h3>
+                    </div>
+                    <p>Nurturing Growth, Inspiring Futures</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Speech Therapy</a></li>
+                        <li><a href="#services">Occupational Therapy</a></li>
+                        <li><a href="#services">Physical Therapy</a></li>
+                        <li><a href="#services">Behavioral Therapy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg width="30" height="30" viewBox="0 0 30 30">
+                                <circle cx="15" cy="15" r="14" fill="#667eea"/>
+                                <path d="M 17 10 L 17 12 L 19 12 L 19 15 L 17 15 L 17 22 L 14 22 L 14 15 L 12 15 L 12 12 L 14 12 L 14 10 Q 14 7 17 7 L 19 7 L 19 10 L 17 10 Z" fill="white"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="30" height="30" viewBox="0 0 30 30">
+                                <circle cx="15" cy="15" r="14" fill="#f093fb"/>
+                                <rect x="9" y="9" width="12" height="12" rx="3" fill="none" stroke="white" stroke-width="2"/>
+                                <circle cx="15" cy="15" r="3" fill="none" stroke="white" stroke-width="2"/>
+                                <circle cx="20" cy="10" r="1" fill="white"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="30" height="30" viewBox="0 0 30 30">
+                                <circle cx="15" cy="15" r="14" fill="#4ECDC4"/>
+                                <path d="M 22 10 L 15 18 L 13 16" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M 8 15 Q 10 12 12 14 L 15 18 L 22 10" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EVORA Child Development Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
